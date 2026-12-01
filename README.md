@@ -1,6 +1,7 @@
 # TheLongDark_Save_Unpack
 
-A Python-based utility notebook for unpacking, splitting, editing, and repacking save files for *The Long Dark*. By combining Base64 encoding/decoding with LZF compression/decompression, this tool converts binary game saves into readable JSON/plain-text segments and allows lossless repacking after modification.
+A Python-based utility notebook for unpacking, splitting, editing, and repacking save files for *The Long Dark*. 
+By combining Base64 encoding/decoding with LZF compression/decompression, this tool converts binary game saves into readable JSON/plain-text segments and allows lossless repacking after modification.
 
 ---
 
