@@ -3,6 +3,10 @@
 A Python-based utility notebook for unpacking, splitting, editing, and repacking save files for *The Long Dark*.  
 By combining Base64 encoding/decoding with LZF compression/decompression, this tool converts binary game saves into readable JSON/plain-text segments and allows lossless repacking after modification.
 
+> [!WARNING]
+> **Backup Your Save Files First!**
+> All save file modifications carry inherent risks, including save corruption, unintended game behavior, or permanent data loss. Always create a complete backup of your original save files before unpacking, editing, or repacking.
+
 ---
 
 ## Features
